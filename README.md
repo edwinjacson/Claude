@@ -12,4 +12,9 @@ Setup step:
 * pip freeze > requirements.txt
 
 * python -m pip install anthropic==1.13.0
-
+ 
+* install ant cli (bash)
+* install go fpr powershell?
+curl -fsSL https://platform.claude.com/install/ant.sh | sh
+ant auth login
+ant messages create --model claude-opus-5-5 --max-tokens 1024 --message "{role: user, content: 'Hello, world'}"
